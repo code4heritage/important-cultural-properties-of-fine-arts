@@ -14,17 +14,17 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-12-14",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月14日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-21",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 10569,
+    "records": 10590,
     "files": 48,
-    "with_coordinates": 3948
+    "with_coordinates": 3964
   },
   "labels": {
     "ledger_id": "台帳ID",
@@ -75,66 +75,66 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 10569,
-    "managed_id": 10569,
-    "category_code": 10569,
-    "category_name": 10569,
-    "url": 10569,
-    "name": 10569,
-    "name_kana": 9067,
-    "quantity": 10390,
-    "types": 10569,
-    "country": 10367,
-    "author": 1922,
-    "period": 10554,
-    "year_text": 2410,
-    "western_year": 2179,
-    "structure": 1173,
-    "inscriptions": 367,
-    "dimensions": 1242,
-    "notes": 186,
-    "annotation": 2233,
-    "designation_kind": 10569,
-    "designation_number": 10569,
+    "ledger_id": 10590,
+    "managed_id": 10590,
+    "category_code": 10590,
+    "category_name": 10590,
+    "url": 10590,
+    "name": 10590,
+    "name_kana": 9088,
+    "quantity": 10410,
+    "types": 10590,
+    "country": 10388,
+    "author": 1928,
+    "period": 10575,
+    "year_text": 2422,
+    "western_year": 2188,
+    "structure": 1185,
+    "inscriptions": 372,
+    "dimensions": 1251,
+    "notes": 187,
+    "annotation": 2239,
+    "designation_kind": 10590,
+    "designation_number": 10590,
     "branch_number": 9950,
-    "national_treasure_class": 10569,
-    "designated_date": 10563,
+    "national_treasure_class": 10590,
+    "designated_date": 10584,
     "national_treasure_date": 1,
     "added_date": 81,
-    "prefecture": 10481,
-    "address": 3947,
-    "latitude": 3948,
-    "longitude": 3948,
-    "storage_facility": 3833,
-    "owner": 10118,
+    "prefecture": 10502,
+    "address": 3963,
+    "latitude": 3964,
+    "longitude": 3964,
+    "storage_facility": 3849,
+    "owner": 10137,
     "custodian": 439,
-    "description": 10279,
-    "detailed_description": 785,
-    "annexes": 952,
-    "itemization": 512,
-    "has_attachment": 10569,
-    "has_itemization": 10569,
-    "has_photo": 10569
+    "description": 10286,
+    "detailed_description": 800,
+    "annexes": 956,
+    "itemization": 513,
+    "has_attachment": 10590,
+    "has_itemization": 10590,
+    "has_photo": 10590
   },
   "facets": {
     "types": {
-      "彫刻": 2758,
-      "工芸品": 2339,
+      "彫刻": 2765,
+      "工芸品": 2346,
       "絵画": 2011,
       "書跡・典籍": 1774,
-      "古文書": 766,
+      "古文書": 773,
       "考古資料": 673,
       "歴史資料": 248
     },
     "period": {
-      "鎌倉": 3117,
-      "平安": 2351,
+      "鎌倉": 3118,
+      "平安": 2352,
       "室町": 721,
       "南北朝": 666,
-      "江戸": 610,
+      "江戸": 612,
       "奈良": 478,
-      "桃山": 371,
-      "南宋": 292,
+      "桃山": 372,
+      "南宋": 293,
       "元": 162,
       "古墳": 155,
       "飛鳥": 129,
@@ -144,9 +144,9 @@
       "高麗": 72,
       "明": 61,
       "鎌倉～江戸": 49,
-      "明治": 46,
-      "鎌倉時代": 43,
-      "平安時代": 41,
+      "明治": 47,
+      "平安時代": 45,
+      "鎌倉時代": 45,
       "平安～鎌倉": 37,
       "鎌倉～南北朝": 34,
       "北宋": 31,
@@ -154,8 +154,8 @@
       "江戸時代": 26,
       "平安～江戸": 25,
       "大正": 22,
+      "室町時代": 21,
       "鎌倉～室町": 21,
-      "室町時代": 19,
       "平安～室町": 17,
       "李朝": 17,
       "平安～南北朝": 16,
@@ -166,8 +166,8 @@
       "欧米 19世紀": 12,
       "殷": 12,
       "鎌倉～桃山": 11,
+      "南北朝時代": 10,
       "北魏": 9,
-      "南北朝時代": 9,
       "旧石器": 9,
       "明治時代": 9,
       "昭和時代": 9,
@@ -187,13 +187,13 @@
       "奈良～江戸": 6,
       "宋": 6,
       "新羅": 6,
+      "第二尚氏時代": 6,
       "奈良～平安時代": 5,
       "室町～安土桃山": 5,
       "室町～江戸": 5,
       "弥生時代後期": 5,
       "晋": 5,
       "桃山及び江戸": 5,
-      "第二尚氏時代": 5,
       "五代": 4,
       "元～南北朝": 4,
       "六朝": 4,
@@ -202,6 +202,7 @@
       "大正時代": 4,
       "奈良～南北朝": 4,
       "奈良～室町": 4,
+      "安土桃山時代": 4,
       "明治～昭和": 4,
       "昭和": 4,
       "朝鮮": 4,
@@ -213,10 +214,10 @@
       "上古": 3,
       "南宋～元～高麗": 3,
       "古墳時代中期": 3,
-      "安土桃山時代": 3,
       "室町～明治": 3,
       "平安～明治": 3,
       "平安～桃山": 3,
+      "平安～江戸時代": 3,
       "弥生時代": 3,
       "明時代": 3,
       "桃山～江戸": 3,
@@ -242,7 +243,7 @@
       "平安～安土桃山": 2,
       "平安～室町時代": 2,
       "平安～室町～江戸": 2,
-      "平安～江戸時代": 2,
+      "平安～明治時代": 2,
       "平安～鎌倉～室町": 2,
       "弥生時代中期": 2,
       "東魏": 2,
@@ -257,6 +258,7 @@
       "鎌倉および南北朝": 2,
       "鎌倉・南北朝時代": 2,
       "鎌倉～平安": 2,
+      "飛鳥～平安時代": 2,
       "飛鳥～江戸": 2,
       "黎時代": 2,
       "14世紀": 1,
@@ -326,7 +328,6 @@
       "平安（九鈷杵は中国～宋時代）": 1,
       "平安／南北朝": 1,
       "平安～南北朝～室町": 1,
-      "平安～明治時代": 1,
       "平安～昭和": 1,
       "平安～鎌倉時代": 1,
       "弥生前期～古墳前期": 1,
@@ -390,7 +391,6 @@
       "飛鳥～宋": 1,
       "飛鳥～室町": 1,
       "飛鳥～平安前期": 1,
-      "飛鳥～平安時代": 1,
       "飛鳥～鎌倉": 1,
       "高麗時代": 1,
       "高麗～鎌倉": 1,
@@ -401,37 +401,37 @@
       "（胴丸）室町 （兜鉢）鎌倉": 1
     },
     "prefecture": {
-      "京都府": 2250,
-      "東京都": 1899,
-      "奈良県": 1135,
+      "京都府": 2253,
+      "東京都": 1904,
+      "奈良県": 1137,
       "滋賀県": 643,
       "大阪府": 520,
-      "愛知県": 354,
+      "愛知県": 355,
       "和歌山県": 306,
-      "兵庫県": 290,
+      "兵庫県": 292,
       "神奈川県": 253,
       "福岡県": 251,
-      "静岡県": 175,
+      "静岡県": 176,
       "三重県": 170,
       "広島県": 145,
-      "千葉県": 140,
+      "千葉県": 141,
       "栃木県": 125,
       "愛媛県": 118,
       "岡山県": 109,
-      "山口県": 97,
+      "山口県": 98,
       "長野県": 96,
       "岐阜県": 92,
       "福井県": 90,
       "香川県": 87,
-      "石川県": 82,
+      "石川県": 83,
       "島根県": 76,
       "高知県": 73,
       "福島県": 65,
       "山形県": 64,
+      "大分県": 63,
       "埼玉県": 62,
-      "大分県": 62,
       "茨城県": 57,
-      "山梨県": 54,
+      "山梨県": 56,
       "岩手県": 52,
       "新潟県": 48,
       "熊本県": 47,
@@ -442,7 +442,7 @@
       "長崎県": 36,
       "北海道": 32,
       "富山県": 32,
-      "鹿児島県": 29,
+      "鹿児島県": 30,
       "徳島県": 26,
       "青森県": 24,
       "沖縄県": 23,
@@ -450,10 +450,10 @@
       "秋田県": 11
     },
     "designation_kind": {
-      "指定": 10569
+      "指定": 10590
     },
     "national_treasure_class": {
-      "重要文化財": 10569
+      "重要文化財": 10590
     }
   },
   "files": [
@@ -527,13 +527,13 @@
       "path": "data/12_chiba.jsonl",
       "area_code": "12",
       "area_name": "千葉県",
-      "records": 140
+      "records": 141
     },
     {
       "path": "data/13_tokyo.jsonl",
       "area_code": "13",
       "area_name": "東京都",
-      "records": 1899
+      "records": 1904
     },
     {
       "path": "data/14_kanagawa.jsonl",
@@ -557,7 +557,7 @@
       "path": "data/17_ishikawa.jsonl",
       "area_code": "17",
       "area_name": "石川県",
-      "records": 82
+      "records": 83
     },
     {
       "path": "data/18_fukui.jsonl",
@@ -569,7 +569,7 @@
       "path": "data/19_yamanashi.jsonl",
       "area_code": "19",
       "area_name": "山梨県",
-      "records": 54
+      "records": 56
     },
     {
       "path": "data/20_nagano.jsonl",
@@ -587,13 +587,13 @@
       "path": "data/22_shizuoka.jsonl",
       "area_code": "22",
       "area_name": "静岡県",
-      "records": 175
+      "records": 176
     },
     {
       "path": "data/23_aichi.jsonl",
       "area_code": "23",
       "area_name": "愛知県",
-      "records": 354
+      "records": 355
     },
     {
       "path": "data/24_mie.jsonl",
@@ -611,7 +611,7 @@
       "path": "data/26_kyoto.jsonl",
       "area_code": "26",
       "area_name": "京都府",
-      "records": 2250
+      "records": 2253
     },
     {
       "path": "data/27_osaka.jsonl",
@@ -623,13 +623,13 @@
       "path": "data/28_hyogo.jsonl",
       "area_code": "28",
       "area_name": "兵庫県",
-      "records": 290
+      "records": 292
     },
     {
       "path": "data/29_nara.jsonl",
       "area_code": "29",
       "area_name": "奈良県",
-      "records": 1135
+      "records": 1137
     },
     {
       "path": "data/30_wakayama.jsonl",
@@ -665,7 +665,7 @@
       "path": "data/35_yamaguchi.jsonl",
       "area_code": "35",
       "area_name": "山口県",
-      "records": 97
+      "records": 98
     },
     {
       "path": "data/36_tokushima.jsonl",
@@ -719,7 +719,7 @@
       "path": "data/44_oita.jsonl",
       "area_code": "44",
       "area_name": "大分県",
-      "records": 62
+      "records": 63
     },
     {
       "path": "data/45_miyazaki.jsonl",
@@ -731,7 +731,7 @@
       "path": "data/46_kagoshima.jsonl",
       "area_code": "46",
       "area_name": "鹿児島県",
-      "records": 29
+      "records": 30
     },
     {
       "path": "data/47_okinawa.jsonl",
